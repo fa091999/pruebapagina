@@ -1,0 +1,16 @@
+h1{
+    text-align: center;
+    background-color: rgba(33, 36, 201, 0.5);
+
+}
+.container{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
